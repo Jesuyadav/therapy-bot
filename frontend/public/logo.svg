@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="248" fill="#6a8caf" stroke="#ffffff" stroke-width="16"/>
+  
+  <!-- Heart Shape -->
+  <path d="M256 350C256 350 160 280 160 210C160 188.9 168.4 168.7 183.4 153.7C198.3 138.8 218.6 130.3 239.7 130.3C260.8 130.3 281.1 138.8 296 153.7L256 193.7L216 153.7C230.9 138.8 251.2 130.3 272.3 130.3C293.4 130.3 313.7 138.8 328.6 153.7C343.6 168.7 352 188.9 352 210C352 280 256 350 256 350Z" fill="#ffffff" stroke="#ffffff" stroke-width="8"/>
+  
+  <!-- Speech Bubble -->
+  <path d="M352 270C352 301.48 309.35 327 256 327C202.65 327 160 301.48 160 270C160 238.52 202.65 213 256 213C309.35 213 352 238.52 352 270Z" fill="#a1c181"/>
+  
+  <!-- Smile Line -->
+  <path d="M220 270C220 270 238 290 256 290C274 290 292 270 292 270" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>
